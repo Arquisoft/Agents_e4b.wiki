@@ -1,5 +1,4 @@
-### **Comandos**
-Dentro del directorio del proyecto
+Comandos lanzados dentro del directorio del proyecto:
 ### Para ejecutar las pruebas unitarias
 mvn test
 ### Para lanzar Spring
